@@ -1,0 +1,11 @@
+city,temperature,humidity,description,wind_speed
+Delhi,38.05,18,haze,2.06
+Mumbai,28.99,74,haze,3.09
+Bangalore,22.94,84,broken clouds,2.06
+Chennai,30.48,72,scattered clouds,3.6
+Kolkata,30.97,79,haze,3.09
+Jaipur,37.62,19,haze,2.57
+Pune,26.72,76,overcast clouds,3.67
+Hyderabad,28.23,74,haze,6.17
+Chandigarh,35.4,16,clear sky,2.66
+Shimla,20.21,29,clear sky,2.68

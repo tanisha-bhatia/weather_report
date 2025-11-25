@@ -1,0 +1,72 @@
+[
+    {
+        "city": "Delhi",
+        "temperature": 38.05,
+        "humidity": 18,
+        "description": "haze",
+        "wind_speed": 2.06
+    },
+    {
+        "city": "Mumbai",
+        "temperature": 28.99,
+        "humidity": 74,
+        "description": "haze",
+        "wind_speed": 3.09
+    },
+    {
+        "city": "Bangalore",
+        "temperature": 22.94,
+        "humidity": 84,
+        "description": "broken clouds",
+        "wind_speed": 2.06
+    },
+    {
+        "city": "Chennai",
+        "temperature": 30.48,
+        "humidity": 72,
+        "description": "scattered clouds",
+        "wind_speed": 3.6
+    },
+    {
+        "city": "Kolkata",
+        "temperature": 30.97,
+        "humidity": 79,
+        "description": "haze",
+        "wind_speed": 3.09
+    },
+    {
+        "city": "Jaipur",
+        "temperature": 37.62,
+        "humidity": 19,
+        "description": "haze",
+        "wind_speed": 2.57
+    },
+    {
+        "city": "Pune",
+        "temperature": 26.72,
+        "humidity": 76,
+        "description": "overcast clouds",
+        "wind_speed": 3.67
+    },
+    {
+        "city": "Hyderabad",
+        "temperature": 28.23,
+        "humidity": 74,
+        "description": "haze",
+        "wind_speed": 6.17
+    },
+    {
+        "city": "Chandigarh",
+        "temperature": 35.4,
+        "humidity": 16,
+        "description": "clear sky",
+        "wind_speed": 2.66
+    },
+    {
+        "city": "Shimla",
+        "temperature": 20.21,
+        "humidity": 29,
+        "description": "clear sky",
+        "wind_speed": 2.68
+    }
+]

@@ -1,0 +1,7 @@
+### Weather Summary Report
+Cities Processed: 10
+Highest Temperature: 38.05°C - Delhi
+Lowest Temperature: 20.21°C - Shimla
+Average Temperature: 30.0°C - Chennai
+
+Clear Weather Cities: 2  Rain in Cities: 0
